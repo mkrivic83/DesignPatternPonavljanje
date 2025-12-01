@@ -26,5 +26,10 @@ class CarCollection implements Iterator{
         return count($this->cars);
     }
 
+    public function last(): ?Car{
+        if(empty($this->cars)) return null;
+        return $this->cars[count($this->cars) - 1];
+    }
+
 }
 ?>
